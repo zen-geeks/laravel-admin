@@ -1,0 +1,8 @@
+{
+  "name": "laravel-admin",
+  "private": true,
+  "version": "3.1",
+  "scripts": {
+    "build": "node resources/assets/admin-minify.js"
+  }
+}

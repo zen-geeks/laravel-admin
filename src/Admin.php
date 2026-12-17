@@ -25,7 +25,7 @@ class Admin
      *
      * @var string
      */
-    const string VERSION = '3.0.15';
+    const string VERSION = '3.1';
 
     /**
      * @var ?Navbar
